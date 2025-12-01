@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web Sixer - Explore our portfolio of stunning website and graphic design projects that drive results.">
+  <title>Web Sixer - Our Work Speaks Louder</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Web Sixer</div>
+      <div class="hamburger">☰</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero parallax">
+    <div class="hero-content">
+      <h1>Our Work Speaks Louder</h1>
+      <p>Each project is a unique collaboration, designed to tell a story, build a brand, and drive results.</p>
+      <a href="contact.html" class="btn-primary">Start Your Project</a>
+    </div>
+  </section>
+
+  <section class="portfolio-filter">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="website">Website</button>
+    <button data-filter="graphic">Graphic Design</button>
+  </section>
+
+  <section class="portfolio-grid">
+    <div class="portfolio-item" data-category="website">
+      <img src="https://images.unsplash.com/photo-1611162617210-b4d602f91086" alt="Fashion Brand Website">
+      <h3>Fashion Brand Website</h3>
+      <p>Shopify integration with custom animations.</p>
+    </div>
+    <div class="portfolio-item" data-category="graphic">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Startup Branding">
+      <h3>Startup Branding Package</h3>
+      <p>Logo, color palette, typography, pitch deck.</p>
+    </div>
+    <div class="portfolio-item" data-category="website">
+      <img src="https://images.unsplash.com/photo-1556742521-750d7b2d83a7" alt="Restaurant Website">
+      <h3>Restaurant Website</h3>
+      <p>Menu system, booking feature, mobile-first.</p>
+    </div>
+    <div class="portfolio-item" data-category="graphic">
+      <img src="https://images.unsplash.com/photo-1545231027-637d2f6210f8" alt="Creative Agency Graphics">
+      <h3>Creative Agency Collab</h3>
+      <p>Hero illustrations, social media graphics.</p>
+    </div>
+    <div class="portfolio-item" data-category="website">
+      <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e175b" alt="Florist E-commerce">
+      <h3>Local Florist E-commerce</h3>
+      <p>Elegant product grid, Shopify backend.</p>
+    </div>
+    <div class="portfolio-item" data-category="graphic">
+      <img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5" alt="Beverage Packaging">
+      <h3>Beverage Packaging</h3>
+      <p>Bold labels, eco-friendly design.</p>
+    </div>
+  </section>
+
+  <section class="behind-work">
+    <h2>Behind the Work</h2>
+    <p>How we crafted a 3-second load time for the florist site: Optimized images, lazy loading, and a streamlined CMS.</p>
+  </section>
+
+  <section class="cta-banner">
+    <h2>Inspired? Let’s Create Yours Together</h2>
+    <a href="contact.html" class="btn-primary">Get Started</a>
+  </section>
+
+  <div class="modal">
+    <div class="modal-content">
+      <span class="close-modal">✕</span>
+      <img src="" alt="Project Image">
+      <h3></h3>
+      <p></p>
+      <p><strong>Testimonial:</strong> <span></span></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="logo">Web Sixer</div>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="services.html">Services</a> |
+      <a href="portfolio.html">Portfolio</a> |
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>
+      <a href="https://linkedin.com">LinkedIn</a> |
+      <a href="https://instagram.com">Instagram</a> |
+      <a href="https://dribbble.com">Dribbble</a>
+    </p>
+    <p>hello@websixer.com | +1 (555) 123-4567 | 123 Design Lane, Creative City, USA</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Subscribe to our newsletter" required>
+      <button type="submit">Join</button>
+    </form>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
